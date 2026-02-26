@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login-page" id="loginPage">
+    <div class="login-box">
+        <h2>Silahkan Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div class="main-content" id="mainContent">
+
+<nav>
+    <h2 class="logo">Moch.Jovanes G.P</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</nav>
+
+<section id="home" class="hero">
+    <div>
+        <h1>Halo, Saya <span>Jovanes</span></h1>
+        <p>Selamat datang di portofolio saya</p>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah pribadi yang memiliki semangat belajar tinggi, disiplin, dan bertanggung jawab.</p>
+    <p>Saya tertarik untuk terus mengembangkan kemampuan serta pengalaman di bidang akademik maupun non-akademik.</p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Keahlian</h2>
+
+   <div class="skill">
+        <p>Sepak Bola</p>
+        <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Futsal</p>
+        <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Voli</p>
+        <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+    </div>
+</section>
+
+<section id="pendidikan" class="pendidikan">
+    <h2>Pendidikan Saya</h2>
+    <div class="project-list">
+        <div class="card">
+            <h3>SDN 1 Ngrawan</h3>
+            <p>Menempuh pendidikan dasar dan membangun fondasi pengetahuan serta karakter.</p>
+        </div>
+
+        <div class="card">
+            <h3>SMPN 1 Berbek</h3>
+            <p>Mengembangkan kemampuan akademik dan keterampilan sosial selama masa sekolah menengah pertama.</p>
+        </div>
+
+        <div class="card">
+            <h3>SMKN 1 Bagor</h3>
+            <p>Mendalami keterampilan sesuai jurusan serta mempersiapkan diri untuk dunia kerja maupun pendidikan lanjutan.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Kontak Saya</h2>
+    <form onsubmit="kirimPesan(event)">
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Portfolio Saya
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
